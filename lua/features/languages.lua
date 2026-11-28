@@ -1,5 +1,8 @@
 vim.pack.add({
   {
+    src = "https://github.com/cue-lang/vim-cue",
+  },
+  {
     src = "https://github.com/neovim/nvim-lspconfig",
   },
   {
@@ -19,6 +22,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
       { "n", "gd", vim.lsp.buf.definition, "Go to definition" },
       { "n", "gr", vim.lsp.buf.references, "Go to references" },
       { "n", "gi", vim.lsp.buf.implementation, "Go to implementation" },
+      { "n", "<leader>r", vim.lsp.buf.rename, "Rename symbol" },
       { "n", "<leader>a", vim.lsp.buf.code_action, "Code action" },
       { "n", "K", vim.lsp.buf.hover, "Show documentation" },
       { "i", "<C-k>", vim.lsp.buf.signature_help, "Show signature help" },
