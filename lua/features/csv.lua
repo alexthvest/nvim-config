@@ -6,4 +6,9 @@ vim.pack.add({
   confirm = false,
 })
 
-require("csvview").setup({})
+require("csvview").setup({
+  view = {
+    display_mode = "border",
+    spacing = { left = 1, right = 1 },
+  },
+})
